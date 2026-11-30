@@ -1,0 +1,305 @@
+{
+  "concetto_iniziale_O_uguale_H": [
+    {
+      "alfa": 0.0,
+      "phi_schienale": 0.0,
+      "tronco_cosce": 100.0
+    },
+    {
+      "alfa": 7.5,
+      "phi_schienale": 0.0,
+      "tronco_cosce": 92.5
+    },
+    {
+      "alfa": 15.0,
+      "phi_schienale": 0.0,
+      "tronco_cosce": 85.0
+    }
+  ],
+  "ginocchia_ferme": {
+    "geometria_cm": {
+      "O_centro_binario": [
+        22.6,
+        -5.2
+      ],
+      "S_rulli_sulla_sella": [
+        8.0,
+        -26.0
+      ],
+      "P_tirante_sulla_sella": [
+        -4.7,
+        -34.0
+      ],
+      "Q_tirante_sullo_schienale_M1": [
+        3.6,
+        -8.0
+      ],
+      "lunghezza_tirante": 27.3,
+      "leva_schienale_HQ": 8.8,
+      "distanza_O_H": 23.2,
+      "raggio_binario": 25.4,
+      "inclinazione_appoggio_rulli_deg": 35.1
+    },
+    "cinematica": {
+      "phi_schienale_M3_deg": 42.1,
+      "tronco_cosce_M2_deg": 116.1,
+      "tronco_cosce_M3_deg": 127.1,
+      "rapporto_min": 2.33,
+      "rapporto_max": 3.92,
+      "rapporto_medio": 2.81,
+      "trasmissione_min_deg": 87.4,
+      "trasmissione_max_deg": 138.3,
+      "spostamento_H_M3_cm": [
+        -0.6,
+        -6.0
+      ],
+      "ginocchio_su_M2_cm": 2.7,
+      "ginocchio_su_M3_cm": 5.3,
+      "retro_seduta_sotto_M3_y_cm": -22.9
+    },
+    "molla_coppia_attorno_O_Nm": {
+      "70": {
+        "M1": 227.9,
+        "M2": 344.6,
+        "M3": 397.7,
+        "per_kg_M1": 3.26,
+        "per_kg_M3": 5.68,
+        "lineare_T0_Nm": 254.8,
+        "lineare_k_Nm_per_grado": 10.63,
+        "errore_lineare_max_Nm": 26.9
+      },
+      "100": {
+        "M1": 321.0,
+        "M2": 488.1,
+        "M3": 564.4,
+        "per_kg_M1": 3.21,
+        "per_kg_M3": 5.64,
+        "lineare_T0_Nm": 359.4,
+        "lineare_k_Nm_per_grado": 15.24,
+        "errore_lineare_max_Nm": 38.4
+      },
+      "120": {
+        "M1": 383.0,
+        "M2": 583.7,
+        "M3": 675.6,
+        "per_kg_M1": 3.19,
+        "per_kg_M3": 5.63,
+        "lineare_T0_Nm": 429.1,
+        "lineare_k_Nm_per_grado": 18.32,
+        "errore_lineare_max_Nm": 46.1
+      }
+    },
+    "molla_solo_precarico_regolabile": {
+      "70": {
+        "precarico_Nm": 220.2,
+        "errore_max_Nm": 51.1
+      },
+      "100": {
+        "precarico_Nm": 359.4,
+        "errore_max_Nm": 38.4
+      },
+      "120": {
+        "precarico_Nm": 452.2,
+        "errore_max_Nm": 69.1
+      }
+    },
+    "molla_braccio_regolabile": {
+      "70": {
+        "braccio_relativo": 0.7,
+        "errore_max_Nm": 3.2
+      },
+      "100": {
+        "braccio_relativo": 1.0,
+        "errore_max_Nm": 0.0
+      },
+      "120": {
+        "braccio_relativo": 1.2,
+        "errore_max_Nm": 2.1
+      }
+    },
+    "stabilita_M3": {
+      "raggio_ribaltamento_cm": 26.7,
+      "casi": [
+        {
+          "statura": 160,
+          "massa": 70,
+          "baricentro_x_cm": -10.4,
+          "margine_cm": 16.3
+        },
+        {
+          "statura": 160,
+          "massa": 120,
+          "baricentro_x_cm": -11.9,
+          "margine_cm": 14.8
+        },
+        {
+          "statura": 178,
+          "massa": 70,
+          "baricentro_x_cm": -11.6,
+          "margine_cm": 15.1
+        },
+        {
+          "statura": 178,
+          "massa": 120,
+          "baricentro_x_cm": -13.2,
+          "margine_cm": 13.5
+        },
+        {
+          "statura": 200,
+          "massa": 70,
+          "baricentro_x_cm": -13.2,
+          "margine_cm": 13.5
+        },
+        {
+          "statura": 200,
+          "massa": 120,
+          "baricentro_x_cm": -14.9,
+          "margine_cm": 11.8
+        }
+      ]
+    }
+  },
+  "autobilanciata": {
+    "geometria_cm": {
+      "O_centro_binario": [
+        5.6,
+        -13.7
+      ],
+      "S_rulli_sulla_sella": [
+        -3.0,
+        -26.0
+      ],
+      "P_tirante_sulla_sella": [
+        -12.0,
+        -24.0
+      ],
+      "Q_tirante_sullo_schienale_M1": [
+        0.1,
+        -8.0
+      ],
+      "lunghezza_tirante": 20.0,
+      "leva_schienale_HQ": 8.0,
+      "distanza_O_H": 14.9,
+      "raggio_binario": 15.0,
+      "inclinazione_appoggio_rulli_deg": 35.2
+    },
+    "cinematica": {
+      "phi_schienale_M3_deg": 31.9,
+      "tronco_cosce_M2_deg": 109.7,
+      "tronco_cosce_M3_deg": 116.9,
+      "rapporto_min": 1.9,
+      "rapporto_max": 2.61,
+      "rapporto_medio": 2.13,
+      "trasmissione_min_deg": 107.4,
+      "trasmissione_max_deg": 142.5,
+      "spostamento_H_M3_cm": [
+        -3.4,
+        -1.9
+      ],
+      "ginocchio_su_M2_cm": 4.8,
+      "ginocchio_su_M3_cm": 9.4,
+      "retro_seduta_sotto_M3_y_cm": -18.8
+    },
+    "molla_coppia_attorno_O_Nm": {
+      "70": {
+        "M1": 75.5,
+        "M2": 157.5,
+        "M3": 215.7,
+        "per_kg_M1": 1.08,
+        "per_kg_M3": 3.08,
+        "lineare_T0_Nm": 84.4,
+        "lineare_k_Nm_per_grado": 9.23,
+        "errore_lineare_max_Nm": 9.3
+      },
+      "100": {
+        "M1": 109.0,
+        "M2": 226.2,
+        "M3": 309.2,
+        "per_kg_M1": 1.09,
+        "per_kg_M3": 3.09,
+        "lineare_T0_Nm": 121.6,
+        "lineare_k_Nm_per_grado": 13.19,
+        "errore_lineare_max_Nm": 13.3
+      },
+      "120": {
+        "M1": 131.3,
+        "M2": 271.9,
+        "M3": 371.5,
+        "per_kg_M1": 1.09,
+        "per_kg_M3": 3.1,
+        "lineare_T0_Nm": 146.5,
+        "lineare_k_Nm_per_grado": 15.82,
+        "errore_lineare_max_Nm": 15.9
+      }
+    },
+    "molla_solo_precarico_regolabile": {
+      "70": {
+        "precarico_Nm": 54.7,
+        "errore_max_Nm": 36.8
+      },
+      "100": {
+        "precarico_Nm": 121.6,
+        "errore_max_Nm": 13.3
+      },
+      "120": {
+        "precarico_Nm": 166.2,
+        "errore_max_Nm": 35.0
+      }
+    },
+    "molla_braccio_regolabile": {
+      "70": {
+        "braccio_relativo": 0.7,
+        "errore_max_Nm": 0.8
+      },
+      "100": {
+        "braccio_relativo": 1.0,
+        "errore_max_Nm": 0.0
+      },
+      "120": {
+        "braccio_relativo": 1.2,
+        "errore_max_Nm": 0.5
+      }
+    },
+    "stabilita_M3": {
+      "raggio_ribaltamento_cm": 26.7,
+      "casi": [
+        {
+          "statura": 160,
+          "massa": 70,
+          "baricentro_x_cm": -10.8,
+          "margine_cm": 15.9
+        },
+        {
+          "statura": 160,
+          "massa": 120,
+          "baricentro_x_cm": -12.1,
+          "margine_cm": 14.6
+        },
+        {
+          "statura": 178,
+          "massa": 70,
+          "baricentro_x_cm": -11.8,
+          "margine_cm": 14.9
+        },
+        {
+          "statura": 178,
+          "massa": 120,
+          "baricentro_x_cm": -13.2,
+          "margine_cm": 13.5
+        },
+        {
+          "statura": 200,
+          "massa": 70,
+          "baricentro_x_cm": -13.0,
+          "margine_cm": 13.7
+        },
+        {
+          "statura": 200,
+          "massa": 120,
+          "baricentro_x_cm": -14.6,
+          "margine_cm": 12.1
+        }
+      ]
+    }
+  }
+}
