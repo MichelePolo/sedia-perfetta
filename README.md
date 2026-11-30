@@ -2,7 +2,9 @@
 
 Workspace di progetto per una sedia da ufficio e lettura per persone da 160 a 200 cm e da 70 a 120 kg: comoda per 8–10 ore, riparabile pezzo per pezzo, con un primo prototipo da 500 € (aumentabile).
 
-**Versione corrente: v0.3.0 — 2026-11-30**
+**Versione corrente: v0.3.1 — 2026-11-30**
+
+Repository: `~/Documenti/Workspaces/sedia-perfetta`, remoto [github.com/MichelePolo/sedia-perfetta](https://github.com/MichelePolo/sedia-perfetta).
 
 ## Stato
 

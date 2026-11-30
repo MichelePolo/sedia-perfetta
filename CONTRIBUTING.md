@@ -52,6 +52,7 @@ Ogni sessione di lavoro lascia un log in `sessioni/AAAA-MM-GG_Snn.md`: richieste
 
 ## 9. Persistenza
 
-- Testi (markdown, codice, JSON): copia nel progetto claude.ai "Sedia Perfetta", cartella `sedia-perfetta/`.
-- Repository git completo (con figure e storia): archivio `sedia-perfetta-vX.Y.Z.tar.gz`.
-- Destinazione definitiva da confermare: `~/Documenti/Workspaces/sedia-perfetta` sul computer o un repository GitHub.
+- Fonte di verità: il repository git in `~/Documenti/Workspaces/sedia-perfetta`, con remoto `github.com/MichelePolo/sedia-perfetta`.
+- Claude lavora e fa commit direttamente nella cartella collegata; il push su GitHub lo fa Michele, finché la sessione non ha accesso al remoto.
+- Copia speculare dei testi nel progetto claude.ai "Sedia Perfetta", cartella `sedia-perfetta/`, aggiornata a ogni versione: serve alle sessioni senza il computer, per esempio dal telefono.
+- I documenti vivi restano su claude.ai (registro in `docs/ARTIFACTS.md`).

@@ -2,6 +2,13 @@
 
 Formato [Keep a Changelog](https://keepachangelog.com/it/1.1.0/), versioni semantiche.
 
+## [0.3.1] — 2026-11-30
+
+### Modificato
+- CONTRIBUTING: la fonte di verità è il repository sul computer, con remoto GitHub; il progetto claude.ai ne è la copia speculare.
+- README: versione 0.3.1.
+- Sessione S02: aggiunto il collegamento della cartella sul computer.
+
 ## [0.3.0] — 2026-11-30
 
 ### Aggiunto
