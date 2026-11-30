@@ -2,6 +2,25 @@
 
 Formato [Keep a Changelog](https://keepachangelog.com/it/1.1.0/), versioni semantiche.
 
+## [0.5.0] — 2026-11-30
+
+### Aggiunto
+- DES-002: scomposizione in componenti (codici PZ), interfacce IF-1…IF-5 risolte, soluzioni per modulo su design, manutenzione, sostituzione, durata, resistenza, mobilità, contatto, tatto, aspetto, ambiente; C completa, B rev. A.
+- `cad/`: quote in `parametri.py`, generatore `genera.py` 1.0.0, 23 DXF, 7 STL, tavole, nesting, verifica d'ingombro di B.
+- ANL-003 e `modelli/strutture/verifiche.py` 1.0.0: statica di B lungo la corsa, altezze della seduta, 16 verifiche tutte con coefficiente ≥ 2.
+- ACQ-001 e `distinta/distinta.csv`: prima sedia (comuni + C) circa 490 € con il percorso economico, circa 800 € nuova; B circa 570 € in più.
+- COS-001 costruzione, MON-001 montaggio di C, MON-002 montaggio di B, COL-001 collaudo.
+- ADR-0009 (prima C, due percorsi di spesa) e ADR-0010 (B rev. A), proposte.
+- CONTRIBUTING: prefissi ACQ, COS, MON, COL e codici dei pezzi.
+
+### Modificato
+- ANL-002 1.1.0 e `molla_b.py` 1.1.0: vincoli d'ingombro reali; molle da 705 N, attacco C a (−10,8; −17,9) cm, l'arco copre 88–120 kg.
+- ADR-0008 rivista con i nuovi valori; RES-002 0.2.1 con la forza di 705 N.
+- README, registro ADR, sessione S02.
+
+### Corretto
+- ANL-002 1.0 supponeva il fondo della seduta a −14 cm e A libero di stare dentro il cerchio del pattino: la copertura 70–120 kg non era realizzabile.
+
 ## [0.4.0] — 2026-11-30
 
 ### Aggiunto

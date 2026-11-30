@@ -11,9 +11,15 @@ Il progetto si gestisce come un repository software: ogni documento ha un ID e u
 | ADR-nnnn | decisioni di progetto | docs/adr/ |
 | ANL-nnn | analisi e modelli | docs/analisi/ + modelli/ |
 | RES-nnn | ricerche (prezzi, fornitori, fonti) | docs/ricerche/ |
+| ACQ-nnn | piani di acquisto | docs/acquisti/ + distinta/ |
+| COS-nnn | istruzioni di costruzione dei pezzi | docs/costruzione/ |
+| MON-nnn | istruzioni di montaggio | docs/costruzione/ |
+| COL-nnn | collaudo e prove | docs/costruzione/ |
 | Snn | sessioni di lavoro | sessioni/ |
 
 I requisiti hanno ID `AREA-nn` (es. `SED-01`) e non si rinumerano mai: un requisito eliminato resta con priorità W e una nota.
+
+I pezzi hanno ID `PZ-<modulo>-nn` (es. `PZ-SED-01`), le righe della distinta `A-nn`. Le quote dei pezzi stanno solo in `cad/parametri.py`: disegni e verifiche si rigenerano da lì, mai ritoccati a mano.
 
 ## 2. Versioni
 

@@ -1,0 +1,378 @@
+{
+  "versione": "1.0.0",
+  "pezzi_da_tagliare": [
+    {
+      "code": "PZ-SED-01",
+      "name": "Piastra della seduta",
+      "mat": "betulla 18 mm",
+      "qty": 1,
+      "notes": "y verso il bordo anteriore; fori Ø8 per dadi a graffe M6 dei braccioli",
+      "ingombro_mm": [
+        500,
+        460
+      ],
+      "area_cm2": 2122
+    },
+    {
+      "code": "PZ-SED-04",
+      "name": "Barretta indice della profondità",
+      "mat": "alluminio 20 × 4",
+      "qty": 1,
+      "notes": "",
+      "ingombro_mm": [
+        140,
+        20
+      ],
+      "area_cm2": 28
+    },
+    {
+      "code": "PZ-SCH-01",
+      "name": "Montante dello schienale (sx e dx uguali)",
+      "mat": "betulla 18 mm",
+      "qty": 2,
+      "notes": "x in avanti, y lungo l'altezza; bulloni M6 × 70 verso le traverse",
+      "ingombro_mm": [
+        71,
+        712
+      ],
+      "area_cm2": 320
+    },
+    {
+      "code": "PZ-SCH-02a",
+      "name": "Traversa bassa",
+      "mat": "betulla 18 mm",
+      "qty": 1,
+      "notes": "fori Ø10 per dadi a botte M6; foro di testa Ø7 × 40 sull'asse di ogni bullone",
+      "ingombro_mm": [
+        444,
+        60
+      ],
+      "area_cm2": 266
+    },
+    {
+      "code": "PZ-SCH-02b",
+      "name": "Traversa media",
+      "mat": "betulla 18 mm",
+      "qty": 1,
+      "notes": "fori Ø10 per dadi a botte M6; foro di testa Ø7 × 40 sull'asse di ogni bullone",
+      "ingombro_mm": [
+        444,
+        60
+      ],
+      "area_cm2": 266
+    },
+    {
+      "code": "PZ-SCH-02c",
+      "name": "Traversa alta",
+      "mat": "betulla 18 mm",
+      "qty": 1,
+      "notes": "fori Ø10 per dadi a botte M6; foro di testa Ø7 × 40 sull'asse di ogni bullone",
+      "ingombro_mm": [
+        444,
+        60
+      ],
+      "area_cm2": 266
+    },
+    {
+      "code": "PZ-SCH-03",
+      "name": "Dima di foratura della dorsale (tubo 50 × 25 × 3, L 510)",
+      "mat": "alluminio 6082-T6",
+      "qty": 1,
+      "notes": "a sinistra la faccia anteriore, a destra la faccia laterale; u = 0 alla base dello schienale",
+      "ingombro_mm": [
+        98,
+        510
+      ],
+      "area_cm2": 382
+    },
+    {
+      "code": "PZ-SCH-05",
+      "name": "Piastra della staffa IF-2",
+      "mat": "alluminio 6082-T6, 6 mm",
+      "qty": 2,
+      "notes": "perno Ø10 a sfera nel foro centrale; fori d'angolo (0, 5, 10, 15, 20) gradi",
+      "ingombro_mm": [
+        99,
+        240
+      ],
+      "area_cm2": 185
+    },
+    {
+      "code": "PZ-TES-01",
+      "name": "Dima di foratura dello stelo (tubo 20 × 20 × 2, L 400)",
+      "mat": "alluminio",
+      "qty": 1,
+      "notes": "fori di regolazione ogni 20 mm",
+      "ingombro_mm": [
+        20,
+        400
+      ],
+      "area_cm2": 80
+    },
+    {
+      "code": "PZ-BRA-02",
+      "name": "Barra di adattamento del bracciolo",
+      "mat": "alluminio 40 × 6",
+      "qty": 2,
+      "notes": "asole a sinistra per la base del bracciolo comprato",
+      "ingombro_mm": [
+        260,
+        40
+      ],
+      "area_cm2": 99
+    },
+    {
+      "code": "PZ-BRA-03",
+      "name": "Dima del ricevitore (2 angolari 30 × 30 × 3, L 120)",
+      "mat": "alluminio",
+      "qty": 2,
+      "notes": "in basso l'ala verso la seduta, in alto l'ala del perno",
+      "ingombro_mm": [
+        120,
+        70
+      ],
+      "area_cm2": 72
+    },
+    {
+      "code": "PZ-POU-01",
+      "name": "Pouf, coperchio",
+      "mat": "betulla 18 mm",
+      "qty": 1,
+      "notes": "",
+      "ingombro_mm": [
+        440,
+        440
+      ],
+      "area_cm2": 1889
+    },
+    {
+      "code": "PZ-POU-02",
+      "name": "Pouf, fianco",
+      "mat": "betulla 18 mm",
+      "qty": 2,
+      "notes": "",
+      "ingombro_mm": [
+        440,
+        362
+      ],
+      "area_cm2": 1593
+    },
+    {
+      "code": "PZ-POU-03",
+      "name": "Pouf, fronte e retro",
+      "mat": "betulla 18 mm",
+      "qty": 2,
+      "notes": "",
+      "ingombro_mm": [
+        404,
+        362
+      ],
+      "area_cm2": 1462
+    },
+    {
+      "code": "PZ-C-02",
+      "name": "Adattatore IF-1 di C",
+      "mat": "betulla 18 mm",
+      "qty": 1,
+      "notes": "asole per interassi 140–160 × 200; foro Ø12 per il perno indice a molla",
+      "ingombro_mm": [
+        320,
+        300
+      ],
+      "area_cm2": 947
+    },
+    {
+      "code": "PZ-B-01",
+      "name": "Fiancata con pattino (2 strati per lato)",
+      "mat": "betulla 18 mm",
+      "qty": 4,
+      "notes": "bordo ad arco R254 attorno a O (226; -52), rivestito con nastro d'acciaio 25 × 2; asola del perno E",
+      "ingombro_mm": [
+        206,
+        132
+      ],
+      "area_cm2": 153
+    },
+    {
+      "code": "PZ-B-02",
+      "name": "Orecchia della cerniera H (2 strati per lato)",
+      "mat": "betulla 18 mm",
+      "qty": 4,
+      "notes": "boccola flangiata in bronzo 12 × 16 in H; distanziale 54 mm verso la fiancata",
+      "ingombro_mm": [
+        160,
+        255
+      ],
+      "area_cm2": 229
+    },
+    {
+      "code": "PZ-B-03",
+      "name": "Piastra laterale della sella",
+      "mat": "acciaio S235, 5 mm, laser",
+      "qty": 2,
+      "notes": "asola grande: asse A con cuscinetti 6003; asola piccola: guida del carrello; fori indice degli scatti 70–120 kg",
+      "ingombro_mm": [
+        294,
+        230
+      ],
+      "area_cm2": 335
+    },
+    {
+      "code": "PZ-B-04",
+      "name": "Piastra centrale della sella, in pianta (x avanti, y laterale)",
+      "mat": "acciaio S235, 5 mm, laser",
+      "qty": 1,
+      "notes": "finestre per il passaggio delle molle; asole per la piastra a farfalla; fori ai bordi per gli angolari verso le piastre laterali",
+      "ingombro_mm": [
+        190,
+        414
+      ],
+      "area_cm2": 633
+    },
+    {
+      "code": "PZ-B-05",
+      "name": "Piastra del carrello di A (disegnata a 0°, si monta lungo l'asola)",
+      "mat": "acciaio S235, 5 mm, laser",
+      "qty": 2,
+      "notes": "foro grande: asse A Ø17; medio: perno di guida Ø12; piccolo: perno indice a molla Ø10 con pomello; leva saldata NO: leva imbullonata",
+      "ingombro_mm": [
+        119,
+        52
+      ],
+      "area_cm2": 46
+    },
+    {
+      "code": "PZ-B-06",
+      "name": "Staffa dell'asse C, a sbalzo dietro l'adattatore",
+      "mat": "acciaio S235, 5 mm, laser",
+      "qty": 4,
+      "notes": "due per lato ai lati di ogni molla; si avvita a un angolare 30 × 30 sotto il bordo posteriore dell'adattatore",
+      "ingombro_mm": [
+        112,
+        33
+      ],
+      "area_cm2": 37
+    },
+    {
+      "code": "PZ-B-09",
+      "name": "Braccio della forcella dello schienale (leva H-Q)",
+      "mat": "alluminio 6082-T6, 6 mm",
+      "qty": 2,
+      "notes": "H in (0; 0), Q in (36; -80); in alto si imbullona al tubo trasversale 50 × 25",
+      "ingombro_mm": [
+        84,
+        260
+      ],
+      "area_cm2": 152
+    },
+    {
+      "code": "PZ-B-11",
+      "name": "Adattatore IF-1 di B",
+      "mat": "betulla 18 mm",
+      "qty": 1,
+      "notes": "come PZ-C-02 ma senza asole del meccanismo; sotto si avvitano gli angolari delle fiancate e delle staffe C",
+      "ingombro_mm": [
+        320,
+        300
+      ],
+      "area_cm2": 957
+    }
+  ],
+  "pezzi_da_stampare": [
+    {
+      "code": "PZ-SED-02_bordo_cascata",
+      "mat": "TPU 95A",
+      "qty": 5,
+      "notes": "stampare in piedi sul profilo; 3 perimetri, riempimento 25% giroide",
+      "bbox_mm": [
+        55.0,
+        50.0,
+        100.0
+      ],
+      "volume_cm3": 105.4
+    },
+    {
+      "code": "PZ-SED-05_guida_seduta",
+      "mat": "PETG",
+      "qty": 4,
+      "notes": "canale per l'angolare 20 × 20; 5 perimetri, 50%",
+      "bbox_mm": [
+        30.0,
+        12.0,
+        60.0
+      ],
+      "volume_cm3": 8.4
+    },
+    {
+      "code": "PZ-LOM-01_cursore",
+      "mat": "PETG",
+      "qty": 1,
+      "notes": "foro trasversale Ø6,5 per il perno a molla da forare dopo la stampa; vite M8 della sporgenza nel naso",
+      "bbox_mm": [
+        34.0,
+        70.5,
+        60.0
+      ],
+      "volume_cm3": 61.5
+    },
+    {
+      "code": "PZ-LOM-02_cuscino_meta",
+      "mat": "PETG",
+      "qty": 2,
+      "notes": "due metà da 150 mm unite con 3 viti M4; stampare sul lato lungo",
+      "bbox_mm": [
+        145.7,
+        40.7,
+        103.9
+      ],
+      "volume_cm3": 62.7
+    },
+    {
+      "code": "PZ-LOM-03_pomello",
+      "mat": "PETG",
+      "qty": 3,
+      "notes": "dado M8 inserito a pressione",
+      "bbox_mm": [
+        40.0,
+        40.0,
+        14.0
+      ],
+      "volume_cm3": 15.5
+    },
+    {
+      "code": "PZ-TES-02_morsetto",
+      "mat": "PETG",
+      "qty": 1,
+      "notes": "si avvita alla traversa alta; foro Ø6,5 laterale per il perno a molla",
+      "bbox_mm": [
+        60.0,
+        50.0,
+        40.0
+      ],
+      "volume_cm3": 102.4
+    },
+    {
+      "code": "PZ-TES-03_guscio_meta",
+      "mat": "PETG",
+      "qty": 2,
+      "notes": "due metà; sopra va la fodera in feltro di lana",
+      "bbox_mm": [
+        134.9,
+        42.2,
+        168.1
+      ],
+      "volume_cm3": 94.9
+    }
+  ],
+  "nesting": {
+    "pannelli": 1,
+    "area_ingombri_m2": 1.68,
+    "pezzi": 21,
+    "ultimo_pannello_altezza_usata_mm": 2142
+  },
+  "ingombri_B": {
+    "bracci_orecchie_contro_sella_min_mm": 0.0,
+    "staffe_C_contro_piastra_centrale_min_mm": 7.7,
+    "nota": "0 = i pezzi si toccano in vista laterale; vanno spostati o sagomati (DES-002, B rev. A)"
+  }
+}

@@ -1,7 +1,7 @@
 ---
 id: RES-002
 titolo: Molle per la culla B
-versione: 0.2.0
+versione: 0.2.1
 data consultazione: 2026-11-30
 stato: molle a gas completate; preventivi da chiedere
 requisiti: REC-03, REC-04
@@ -11,7 +11,7 @@ decisioni: ADR-0007, ADR-0008
 
 # RES-002 — Molle per la culla B
 
-Le molle a gas sono la scelta (ANL-002, ADR-0008): servono due molle da circa 730 N, corsa 100 mm, lunghezza 265 mm, una bloccabile rigida in compressione (≥ 2 kN) e una normale. Costo stimato 170–250 €.
+Le molle a gas sono la scelta (ANL-002, ADR-0008): servono due molle da circa 705 N (ANL-002 1.1), corsa 100 mm, lunghezza 265 mm, una bloccabile rigida in compressione (≥ 2 kN) e una normale. Costo stimato 170–250 €.
 
 ## 1. Molle a gas
 - Forze standard da 10 a 5000 N ([Bansbach](https://www.globalspec.com/BansbachEasylift/ref/GasSpring_ForceDiagram.pdf)).
@@ -24,7 +24,7 @@ Le molle a gas sono la scelta (ANL-002, ADR-0008): servono due molle da circa 73
 ## 2. Molle a gas bloccabili
 - Una molla bloccabile fa da molla e da blocco (REC-04) in un solo pezzo, come nelle poltrone relax e nei sedili dei treni.
 - Tipi Bansbach: B con blocco elastico; K rigido in estensione e quasi rigido in compressione; KX rigido nei due versi, 0–2600 N, corsa 20–250 mm ([GlobalSpec](https://www.globalspec.com/FeaturedProducts/Detail/BansbachEasylift/Bansbach_Lockable_Gas_Springs/356807/1)).
-- Suspa: blocco rigido in compressione fino a 3,6 volte F1 (massimo 6500 N) o 5,8 volte F1, secondo il modello ([Suspa](https://www.suspa.com/us/products/lockable-gas-springs/rigid-locking)). Per 730 N fanno circa 2600 N, sopra i 1912 N richiesti.
+- Suspa: blocco rigido in compressione fino a 3,6 volte F1 (massimo 6500 N) o 5,8 volte F1, secondo il modello ([Suspa](https://www.suspa.com/us/products/lockable-gas-springs/rigid-locking)). Per 705 N fanno circa 2540 N, sopra i 1928 N richiesti (ANL-002 1.1).
 - Stabilus Bloc-O-Lift: esempio con blocco a 3000 N in compressione, 551–600 N, corsa 76–100 mm, 351–400 mm di lunghezza ([Monroe](https://catalog.monroeengineering.com/item/gas-springs-industrial/locking-gas-springs/732125-1?plpver=30)); altro esempio con blocco a 2000 N in estensione e 5000 N in compressione ([Monroe](https://catalog.monroeengineering.com/cs/printitem/gas-springs-industrial/locking-gas-springs/732001-1)).
 - Camloc GS-B3: blocco in qualunque punto della corsa, corsa 100 mm, lunghezza 265 mm, 150–1000 N, tubo 28 mm, attacco M10 × 1 ([RS](https://uk.rs-online.com/web/p/gas-struts/1946523)). La sorella da 100–600 N costa 122,78 € IVA inclusa ([RS](https://it.rs-online.com/web/p/molle-a-gas/1946520)); la versione da 1000 N è a 107,41 £ ([Essentra](https://essentracomponents.com/en-gb/p/locking-gas-springs)).
 - Due molle in parallelo: McMaster-Carr consiglia di usarne una bloccabile e una normale ([McMaster-Carr](https://www.mcmaster.com/product/65145K83/)).
@@ -39,8 +39,8 @@ Le molle a gas sono la scelta (ANL-002, ADR-0008): servono due molle da circa 73
 
 | Voce | Candidato | Prezzo indicativo | Da verificare |
 | --- | --- | --- | --- |
-| Molla bloccabile, 730 N, 100 / 265 mm | Camloc GS-B3 150–1000 N (RS 194-6523) o Bansbach K/KX su misura | 100–125 € | blocco rigido in compressione ≥ 2 kN; come si ordina la forza |
-| Molla normale, 730 N, stessa lunghezza | stesso fornitore della bloccabile | 40–75 € | lunghezza uguale entro 2 mm; stessa progressione |
+| Molla bloccabile, 705 N, 100 / 265 mm | Camloc GS-B3 150–1000 N (RS 194-6523) o Bansbach K/KX su misura | 100–125 € | blocco rigido in compressione ≥ 2 kN; come si ordina la forza |
+| Molla normale, 705 N, stessa lunghezza | stesso fornitore della bloccabile | 40–75 € | lunghezza uguale entro 2 mm; stessa progressione |
 | Sblocco | cavo Bowden con pulsante, 750–1000 mm | 30–45 € | compatibile con la testa della molla |
 | Totale | | 170–245 € | |
 
@@ -52,5 +52,5 @@ Le molle a gas sono la scelta (ANL-002, ADR-0008): servono due molle da circa 73
 - [x] Dimensionare attacchi e corsa della molla a gas sulla geometria di ANL-001 (ANL-002).
 - [x] Prezzi delle molle bloccabili (sezione 2): l'idea di due molle bloccabili è sostituita da una bloccabile e una normale.
 - [ ] Chiedere a RS o Camloc il blocco in compressione del GS-B3 e se la forza si ordina su misura.
-- [ ] Preventivo Bansbach per una coppia da 730 N, corsa 100 mm, 265 mm: una K o KX e una normale.
+- [ ] Preventivo Bansbach per una coppia da 705 N, corsa 100 mm, 265 mm: una K o KX e una normale.
 - [ ] Coppie delle taglie Rosta grandi: rimandato, non serve per ADR-0008.

@@ -1,0 +1,256 @@
+{
+  "versione": "1.0.0",
+  "carichi": {
+    "utente_kg": 120,
+    "fattore_dinamico": 2.0,
+    "spinta_schienale_N": 1000,
+    "bracciolo_N": 1000
+  },
+  "culla_B": {
+    "70": {
+      "tirante_per_lato_N": [
+        221,
+        672
+      ],
+      "rulli_per_lato_N": [
+        0,
+        1935
+      ],
+      "fine_corsa_max_N": 904,
+      "E_radiale_max_N": 1736,
+      "H_per_lato_max_N": 886
+    },
+    "100": {
+      "tirante_per_lato_N": [
+        316,
+        960
+      ],
+      "rulli_per_lato_N": [
+        0,
+        2770
+      ],
+      "fine_corsa_max_N": 608,
+      "E_radiale_max_N": 2766,
+      "H_per_lato_max_N": 1266
+    },
+    "120": {
+      "tirante_per_lato_N": [
+        379,
+        1152
+      ],
+      "rulli_per_lato_N": [
+        0,
+        2638
+      ],
+      "fine_corsa_max_N": 576,
+      "E_radiale_max_N": 2659,
+      "H_per_lato_max_N": 1519
+    }
+  },
+  "culla_B_vuota_M1": {
+    "fine_corsa_N": 2398,
+    "coppia_Nm": 480
+  },
+  "rulli_mm": [
+    [
+      66.8,
+      -279.3
+    ],
+    [
+      187.4,
+      -326.8
+    ]
+  ],
+  "perno_fine_corsa_mm": [
+    174.2,
+    -245.2
+  ],
+  "altezza_seduta": {
+    "pistone corto": {
+      "B_mm": [
+        420,
+        520
+      ],
+      "C_mm": [
+        388,
+        488
+      ]
+    },
+    "pistone normale": {
+      "B_mm": [
+        460,
+        560
+      ],
+      "C_mm": [
+        428,
+        528
+      ]
+    }
+  },
+  "seduta_sopra_cono_mm": {
+    "B": 180,
+    "C": 148
+  },
+  "verifiche": [
+    {
+      "verifica": "piastra della seduta, flessione sullo sbalzo",
+      "pezzo": "PZ-SED-01",
+      "sollecitazione": 1.9,
+      "ammissibile": 40.0,
+      "unita": "MPa",
+      "coeff_sicurezza": 21.5,
+      "esito": "ok",
+      "note": "betulla 18 mm, carico 2 × 120 kg distribuito"
+    },
+    {
+      "verifica": "dorsale 50×25×3, flessione alla staffa",
+      "pezzo": "PZ-SCH-03",
+      "sollecitazione": 105.5,
+      "ammissibile": 250.0,
+      "unita": "MPa",
+      "coeff_sicurezza": 2.4,
+      "esito": "ok",
+      "note": "Al 6082-T6; con 6060-T6 il coefficiente scende a 1,6"
+    },
+    {
+      "verifica": "perno indice IF-2 Ø10, taglio doppio",
+      "pezzo": "PZ-SCH-05",
+      "sollecitazione": 33.7,
+      "ammissibile": 371.2,
+      "unita": "MPa",
+      "coeff_sicurezza": 11.0,
+      "esito": "ok",
+      "note": ""
+    },
+    {
+      "verifica": "staffa IF-2 6 mm, rifollamento del perno",
+      "pezzo": "PZ-SCH-05",
+      "sollecitazione": 44.2,
+      "ammissibile": 250.0,
+      "unita": "MPa",
+      "coeff_sicurezza": 5.7,
+      "esito": "ok",
+      "note": ""
+    },
+    {
+      "verifica": "dorsale, rifollamento delle pareti sul perno",
+      "pezzo": "PZ-SCH-03",
+      "sollecitazione": 88.3,
+      "ammissibile": 250.0,
+      "unita": "MPa",
+      "coeff_sicurezza": 2.8,
+      "esito": "ok",
+      "note": ""
+    },
+    {
+      "verifica": "bracciolo, trazione sul fissaggio M6",
+      "pezzo": "PZ-BRA-03",
+      "sollecitazione": 1.5,
+      "ammissibile": 3.0,
+      "unita": "kN",
+      "coeff_sicurezza": 2.0,
+      "esito": "ok",
+      "note": "dadi a graffe M6 nel multistrato: tenuta stimata 3 kN, da provare"
+    },
+    {
+      "verifica": "tirante M12, trazione",
+      "pezzo": "PZ-B-07",
+      "sollecitazione": 27.3,
+      "ammissibile": 640.0,
+      "unita": "MPa",
+      "coeff_sicurezza": 23.4,
+      "esito": "ok",
+      "note": ""
+    },
+    {
+      "verifica": "tirante M12, carico di punta",
+      "pezzo": "PZ-B-07",
+      "sollecitazione": 2.3,
+      "ammissibile": 12.86,
+      "unita": "kN",
+      "coeff_sicurezza": 5.6,
+      "esito": "ok",
+      "note": "Euler, estremi a snodo"
+    },
+    {
+      "verifica": "rullo a perno KR 47, carico statico",
+      "pezzo": "PZ-B-08",
+      "sollecitazione": 5.5,
+      "ammissibile": 12.0,
+      "unita": "kN",
+      "coeff_sicurezza": 2.2,
+      "esito": "ok",
+      "note": "C0 minimo richiesto, da verificare sul catalogo"
+    },
+    {
+      "verifica": "pattino, pressione sul nastro d'acciaio 25×2",
+      "pezzo": "PZ-B-01",
+      "sollecitazione": 76.9,
+      "ammissibile": 235.0,
+      "unita": "MPa",
+      "coeff_sicurezza": 3.1,
+      "esito": "ok",
+      "note": "contatto stimato 24 × 3 mm"
+    },
+    {
+      "verifica": "asse C Ø20, flessione",
+      "pezzo": "PZ-B-06",
+      "sollecitazione": 23.1,
+      "ammissibile": 340.0,
+      "unita": "MPa",
+      "coeff_sicurezza": 14.7,
+      "esito": "ok",
+      "note": "C45"
+    },
+    {
+      "verifica": "asse A Ø25, flessione",
+      "pezzo": "PZ-B-05",
+      "sollecitazione": 114.5,
+      "ammissibile": 340.0,
+      "unita": "MPa",
+      "coeff_sicurezza": 3.0,
+      "esito": "ok",
+      "note": "C45"
+    },
+    {
+      "verifica": "braccio di P, tubo 40×40×4 a sbalzo",
+      "pezzo": "PZ-B-12",
+      "sollecitazione": 34.0,
+      "ammissibile": 235.0,
+      "unita": "MPa",
+      "coeff_sicurezza": 6.9,
+      "esito": "ok",
+      "note": ""
+    },
+    {
+      "verifica": "fiancata, rifollamento sul fine corsa",
+      "pezzo": "PZ-B-01",
+      "sollecitazione": 2.4,
+      "ammissibile": 20.0,
+      "unita": "MPa",
+      "coeff_sicurezza": 8.3,
+      "esito": "ok",
+      "note": "betulla, manicotto Ø32"
+    },
+    {
+      "verifica": "perno E Ø20 (fine corsa e antisollevamento), flessione",
+      "pezzo": "PZ-B-04",
+      "sollecitazione": 105.7,
+      "ammissibile": 340.0,
+      "unita": "MPa",
+      "coeff_sicurezza": 3.2,
+      "esito": "ok",
+      "note": "sbalzo 30 mm"
+    },
+    {
+      "verifica": "cerniera H, boccola 12×16 nel multistrato",
+      "pezzo": "PZ-B-02",
+      "sollecitazione": 5.3,
+      "ammissibile": 20.0,
+      "unita": "MPa",
+      "coeff_sicurezza": 3.8,
+      "esito": "ok",
+      "note": "betulla, boccola in bronzo flangiata"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 ---
 id: ANL-002
 titolo: Molle della culla B
-versione: 1.0.0
+versione: 1.1.0
 data: 2026-11-30
 stato: completata
-codice: modelli/molla_b/molla_b.py
+codice: modelli/molla_b/molla_b.py (1.1.0)
 risultati: modelli/molla_b/risultati/risultati_molla_b.json
 basata su: ANL-001
 decisioni: ADR-0007, ADR-0008
@@ -13,7 +13,9 @@ ricerche: RES-002
 
 # ANL-002 — Molle della culla B
 
-Due molle a gas da 730 N, con l'attacco sulla sella che scorre su un arco a scatti, reggono da 70 a 120 kg: da 3–7° in poi la seduta è quasi in equilibrio, in M1 tiene ferma la postura di lavoro.
+Due molle a gas da 705 N con l'attacco sulla sella che scorre su un arco a scatti reggono bene da 88 a 120 kg: dopo i primi gradi la seduta è quasi in equilibrio, in M1 tiene ferma la postura di lavoro. Per 70–88 kg servono molle più deboli.
+
+**Versione 1.1** — gli ingombri reali di DES-002 hanno abbassato il fondo dell'adattatore da −14 a −17,3 cm e vietato ad A di entrare nel cerchio che il pattino spazza ruotando. Con la v1.0 (C a −16,7 cm, molle da 727 N) l'arco copriva 70–120 kg; con gli ingombri veri no.
 
 ## Domande
 1. Quanto lavoro devono assorbire le molle da M1 a M3?
@@ -23,58 +25,53 @@ Due molle a gas da 730 N, con l'attacco sulla sella che scorre su un arco a scat
 
 ## Metodo
 - Geometria e coppia richiesta attorno a O da ANL-001 (variante "ginocchia ferme"), corpo di 178 cm, da 70 a 120 kg.
-- Molla a gas: F = F1 · (1 + p · s / S), con F1 forza a molla estesa, s compressione, S corsa, progressione p = 0,30 (sensibilità 0,15–0,50).
-- Due molle uguali, una per fianco della sella. Misure di catalogo: corsa 100 mm con lunghezza 265 mm, oppure corsa 150 mm con 365 mm (famiglia Camloc GS-B3, RES-002).
-- Attacco C sulla culla; attacco A sulla fiancata della sella, su un arco di cerchio di raggio uguale alla lunghezza della molla in M1 e centrato dove sta C in M1. Così, in M1, spostare A cambia il braccio della molla attorno a O ma non la sua lunghezza.
-- Ottimizzazione con evoluzione differenziale (scipy) su C, F1, precompressione e posizione di A per 70, 100 e 120 kg. Obiettivo: coppia delle molle tra 1,00 e 1,12 volte quella richiesta. Vincoli: 5 mm di corsa libera a fine corsa, A sotto i rulli (y ≤ −27 cm), C sopra la sella per tutta la corsa (y ≥ −25 cm).
-- Spinta per lasciare M1: lavori virtuali su un punto dello schienale 40 cm sopra l'anca, spinta perpendicolare. Attrito 30–50 N per molla. Blocco: si blocca una sola molla, che regge 1,5 volte il carico statico meno la spinta dell'altra.
+- Molla a gas: F = F1 · (1 + p · s / S), progressione p = 0,30 (sensibilità 0,15–0,50).
+- Due molle uguali, una bloccabile e una normale. Misure di catalogo: corsa 100 / 265 mm oppure 150 / 365 mm (RES-002).
+- Attacco C sulla culla; attacco A sulla piastra della sella, su un arco di raggio uguale alla lunghezza della molla in M1 e centrato dove sta C in M1: in M1 spostare A cambia il braccio della molla ma non la sua lunghezza.
+- Vincoli 1.1: C sotto le guide della seduta (y ≤ −17,9 cm) e, dove c'è l'adattatore, sotto −20,5 cm; C sopra la piastra centrale della sella (−26,5 cm) per tutta la corsa; A ad almeno 28,8 cm da O.
+- Ottimizzazione con evoluzione differenziale; obiettivo: coppia delle molle tra 1,00 e 1,12 volte quella richiesta.
 
 ## Risultati
 
-**1. Lavoro da M1 a M3**: 87 J a 70 kg, 124 J a 100 kg, 148 J a 120 kg. A 100 kg le molle scelte ne assorbono 131.
+**1. Lavoro da M1 a M3**: 87 J a 70 kg, 124 J a 100 kg, 148 J a 120 kg.
 
 **2. Molle e attacchi**
 
-| Grandezza | Valore |
-| --- | --- |
-| Molle | 2 a gas, una bloccabile e una normale |
-| Corsa e lunghezza | 100 mm; 265 mm estesa, 165 mm compressa |
-| Forza F1 | 727 N per molla (1453 N in tutto); in M3 da 867 a 934 N per molla |
-| Attacco C sulla culla | x = −11,0 cm, y = −16,7 cm (dietro e sotto l'anca) |
-| Arco di A | raggio 26,2 cm, centro in C con la sedia in M1; 15,9 cm da 70 a 120 kg |
-| Precompressione in M1 | 3 mm |
-| Compressione in M3 | da 64 mm (70 kg) a 95 mm (120 kg) |
-| Alternativa 150 mm / 365 mm | quasi equivalente (errore 2,60 contro 2,58) |
+| Grandezza | v1.1 | v1.0 |
+| --- | --- | --- |
+| Molle | 2, corsa 100 mm, 265 mm, una bloccabile | uguale |
+| Forza F1 per molla | 705 N | 727 N |
+| Attacco C sulla culla | (−10,8; −17,9) cm | (−11,0; −16,7) cm |
+| Arco di A | raggio 26,2 cm, 10,0 cm da 70 a 120 kg | 26,2 cm, 15,9 cm |
+| Compressione in M3 | 78–95 mm | 64–95 mm |
+| Blocco, molla bloccabile da sola | 1928 N in compressione | 1912 N |
+| Fine corsa M1 a sedia vuota | 491 N·m | 507 N·m |
+| Attrito attorno a O | 19–31 N·m | 18–31 N·m |
 
-**3. Scatti di regolazione**
+**3. Scatti**
 
-| Scatto | A (x; y) cm | Braccio M1 → M3 | Rapporto in M1 | Rapporto da 5° in poi | Spinta per lasciare M1 |
-| --- | --- | --- | --- | --- | --- |
-| 70 kg | 13,1; −27,0 | 23,8 → 22,6 cm | 1,54 | 0,99–1,17 | 74–88 N |
-| 80 kg | 12,2; −28,8 | 25,7 → 25,2 cm | 1,46 | 0,98–1,12 | 72–88 N |
-| 90 kg | 11,0; −30,9 | 27,9 → 28,0 cm | 1,42 | 0,99–1,10 | 73–90 N |
-| 100 kg | 9,5; −33,1 | 30,0 → 30,8 cm | 1,38 | 0,99–1,07 | 73–91 N |
-| 110 kg | 7,2; −35,5 | 32,2 → 33,5 cm | 1,35 | 0,99–1,06 | 73–93 N |
-| 120 kg | 2,9; −38,9 | 34,6 → 35,5 cm | 1,33 | 0,98–1,05 | 76–97 N |
+| Scatto | Rapporto in M1 | Rapporto da 5° in poi | Spinta per lasciare M1 |
+| --- | --- | --- | --- |
+| 70 kg | 1,78 | 1,26–1,39 | 108–125 N |
+| 80 kg | 1,57 | 1,10–1,22 | 89–106 N |
+| 90 kg | 1,41 | 0,99–1,09 | 71–88 N |
+| 100 kg | 1,37 | 0,99–1,07 | 71–90 N |
+| 110 kg | 1,34 | 1,00–1,05 | 72–92 N |
+| 120 kg | 1,29 | 0,96–1,01 | 66–87 N |
 
-Rapporto = coppia delle molle / coppia richiesta. Spinta: senza attrito → con 50 N di attrito per molla.
-
-- Il braccio va da 0,79 a 1,15 volte quello di 100 kg: conferma ADR-0007, che stimava 0,7–1,2.
-- In M1 la forza delle molle su A è perpendicolare all'arco, quindi spostare A costa solo l'attrito. Ogni molla spinge circa 730 N: su A servono rotelle su cuscinetto, non un perno che striscia. Le due fiancate hanno un arco ciascuna e A è un unico asse trasversale mosso da una leva.
+Rapporto = coppia delle molle / coppia richiesta. Spinta sullo schienale, 40 cm sopra l'anca, senza attrito → con 50 N di attrito per molla. Gli scatti 70 e 80 kg coincidono: A è già al limite del pattino.
 
 **4. Comportamento**
-- **M1 stabile**: in M1 le molle danno il 33–54% di coppia in più. La sedia resta ferma mentre si lavora; per iniziare a reclinare serve una spinta di 72–97 N sullo schienale.
-- **Poi galleggia**: oltre 3,5° (100 kg) o 7° (70 kg) il rapporto resta tra 0,98 e 1,17. L'attrito (18–31 N·m attorno a O) copre il piccolo difetto vicino a M3 (al massimo 12 N·m): la seduta resta dove la si lascia.
-- **Perché non si fa meglio**: la coppia richiesta sale in fretta nei primi gradi (rapporto di sincronizzazione 3,9, ANL-001), quella di una molla a gas sale quasi in linea retta. Con ingombri più larghi il risultato non cambia.
-- **Fine corsa M1**: a sedia vuota le molle lo spingono con fino a 507 N·m; serve un tampone in elastomero.
-- **Blocco**: la molla bloccabile, da sola, deve reggere 1912 N in compressione senza cedere.
-- **Progressione**: con 0,15 il rapporto minimo scende a 0,88–0,91 e la seduta tende ad affondare (uno scatto in più); con 0,50 sale a 1,09–1,10 e la seduta tende a tornare (uno scatto in meno).
-- **Temperatura**: circa ±3,4% di forza ogni 10 °C, meno di mezzo scatto.
+- **M1 stabile**: in M1 le molle danno il 29–78% di coppia in più; per reclinare serve una spinta di 66–125 N.
+- **Poi galleggia** per 88–120 kg: il rapporto resta tra 0,96 e 1,09, e l'attrito copre il piccolo difetto vicino a M3.
+- **Sotto 88 kg** la sedia spinge troppo: per 70–88 kg serve una coppia di molle da circa 600 N, oppure molle con valvola di sfiato (RES-002).
+- **Progressione**: con 0,15 il rapporto minimo a 100–120 kg scende a 0,85–0,89 (uno scatto in più); con 0,50 sale a 1,06–1,10 (uno in meno).
+- **Temperatura**: circa ±3,4% ogni 10 °C.
 
 ## Limiti
-- Modello piano: le molle stanno ai fianchi della sella. Ingombri e collisioni con rulli e binario vanno verificati in CAD; in vista laterale la molla dello scatto 70 kg passa a 1–2 cm dai rulli.
-- Progressione, attrito e forza di blocco sono valori di catalogo o stime: vanno misurati sulle molle comprate, poi si rilancia lo script con `--progressione`.
-- Corpo rigido e tronco solidale allo schienale, come in ANL-001: la spinta reale dipende da come ci si appoggia.
+- Modello piano; disposizione in larghezza e ingombri in DES-002 (B rev. A).
+- Progressione, attrito e forza di blocco sono valori di catalogo o stime: si misurano sulle molle comprate e si rilancia lo script con `--progressione`.
+- Corpo rigido e tronco solidale allo schienale, come in ANL-001.
 
 ## Riproduzione
 ```

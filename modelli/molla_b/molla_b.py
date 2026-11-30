@@ -1,5 +1,5 @@
 """
-Sedia Perfetta — Architettura B — molla_b.py v1.0.0 (ANL-002)
+Sedia Perfetta — Architettura B — molla_b.py v1.1.0 (ANL-002)
 Dimensionamento delle molle a gas della culla B sulla geometria di ANL-001.
 
 Idea chiave: l'attacco fisso A della molla scorre su un arco di cerchio centrato sul punto
@@ -45,7 +45,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "culla_b"))
 import culla_b as cb  # noqa: E402
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 RESULTS_B = HERE.parent / "culla_b" / "risultati" / "risultati_culla_b.json"
 
 # molle di catalogo (famiglia Camloc GS-B3 bloccabile: lunghezza estesa = 2 × corsa + 65 mm)
@@ -65,9 +65,11 @@ MASSE = (70, 100, 120)
 SCATTI = (70, 80, 90, 100, 110, 120)
 DIST_SPINTA = 40.0                # cm sopra H lungo lo schienale, dove si spinge per reclinare
 
-A_BOUNDS = ((-20.0, 20.0), (-42.0, -27.0))  # A sulla fiancata della sella, sotto i rulli
-C_BOUNDS = ((-15.0, 31.0), (-24.0, -12.0))  # C sotto la seduta in M1
-C_Y_MIN = cb.SADDLE_TOP_Y + 1.0             # C resta sopra la sella per tutta la corsa
+A_BOUNDS = ((-20.0, 22.0), (-42.0, -24.0))  # A sulla piastra laterale della sella
+A_MIN_DIST_O = 28.8                         # A fuori dal pattino che ruota: R 25,4 + cuscinetto 2,35 + 1 cm
+C_BOUNDS = ((-15.0, 31.0), (-24.0, -17.9))  # C sotto le guide della seduta (fondo a −16,3 cm) con l'asse Ø20
+C_UNDER_ADAPTER = (-6.0, -20.5)             # da x = −6 cm in avanti c'è l'adattatore IF-1 (fondo a −17,3 cm): lì C sta sotto −20,5
+C_Y_MIN = -26.5                             # C resta sopra la piastra centrale della sella per tutta la corsa
 
 
 def load_geometry() -> cb.Geometry:
@@ -120,7 +122,7 @@ def evaluate(C0, F1, s0, theta, m, cat, p=None):
     A = a_on_arc(C0, L1, theta)
     sp = spring(C0, A, F1, s0, S, p)
     pen = 0.0
-    if not inside(A, A_BOUNDS):
+    if not inside(A, A_BOUNDS) or np.linalg.norm(A - GEO.O) < A_MIN_DIST_O:
         pen += 1e3
     if sp["arm"].min() <= 0.02:
         pen += 1e4
@@ -131,6 +133,8 @@ def evaluate(C0, F1, s0, theta, m, cat, p=None):
 def objective(x, cat):
     C0, F1, s0, th = x[0:2], x[2], x[3], x[4:7]
     if not inside(C0, C_BOUNDS) or cradle_path(C0)[:, 1].min() < C_Y_MIN:
+        return 1e6
+    if C0[0] > C_UNDER_ADAPTER[0] and C0[1] > C_UNDER_ADAPTER[1]:
         return 1e6
     e = sum(evaluate(C0, F1, s0, t, m, cat)[0] for t, m in zip(th, MASSE))
     span = abs(th[2] - th[0]) * cb.DEG * (cat["lunghezza_estesa_mm"] / 10.0 - s0)

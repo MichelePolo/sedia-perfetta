@@ -1,0 +1,39 @@
+codice,traccia,modulo,descrizione,tipo,quantita,unita,prezzo_unitario_eur,totale_eur,stato_prezzo,fonte,data_prezzo,pezzi
+A-01,comune,materiali,"Multistrato di betulla 18 mm, pannello 1250 × 2500 (basta per comuni, C e B)",acquisto,1,pannello,170.0,170.0,stima,https://www.bax-shop.it/componenti-per-flight-case/flight-case-panel-material,2026-11-30,"PZ-SED-01, PZ-SCH-01/02, PZ-POU, PZ-C-02, PZ-B-01/02/11"
+A-02,comune,lavorazioni,Fresatura CNC del multistrato (DXF in cad/dxf),servizio,1,lavoro,90.0,90.0,"stima, da chiedere",https://fablabs.io/labs/veronafablab,2026-11-30,
+A-03,comune,stampa 3D,Filamento PETG,acquisto,1,kg,22.0,22.0,stima,,2026-11-30,"PZ-SED-05, PZ-LOM, PZ-TES"
+A-04,comune,stampa 3D,Filamento TPU 95A,acquisto,0.5,kg,36.0,18.0,stima,,2026-11-30,PZ-SED-02
+A-05,comune,schienale,Tubo di alluminio 6082-T6 50 × 25 × 3,acquisto,0.6,m,20.0,12.0,stima,,2026-11-30,PZ-SCH-03
+A-06,comune,poggiatesta,Tubo quadro di alluminio 20 × 20 × 2,acquisto,0.5,m,8.0,4.0,stima,,2026-11-30,PZ-TES-01
+A-07,comune,braccioli,Piatto di alluminio 40 × 6,acquisto,0.6,m,10.0,6.0,stima,,2026-11-30,PZ-BRA-02
+A-08,comune,braccioli,Angolare di alluminio 30 × 30 × 3,acquisto,0.5,m,10.0,5.0,stima,,2026-11-30,PZ-BRA-03
+A-09,comune,seduta,Angolare di alluminio 20 × 20 × 2 (guide) e piatto 20 × 4 (barretta indice),acquisto,1,kit,8.0,8.0,stima,,2026-11-30,"PZ-SED-04, guide"
+A-10,comune,schienale,"Piastre IF-2 in alluminio 6082 da 6 mm, fresate o tagliate",servizio,2,pezzo,10.0,20.0,stima,,2026-11-30,PZ-SCH-05
+A-11,comune,schienale,Rete 3D elastica 8 mm per la calza dello schienale,acquisto,1.2,m,35.9,43.08,verificato,https://www.extremtextil.de/en/fabrics/spacer-fabrics/3d-mesh,2026-11-30,
+A-12,comune,seduta,Rete 3D 6 mm per la fodera della seduta,acquisto,0.8,m,46.9,37.52,verificato,https://www.extremtextil.de/en/fabrics/spacer-fabrics/3d-mesh,2026-11-30,
+A-13,comune,seduta,"Gommapiuma HR 40 kg/m³, lastre 25 e 15 mm, 500 × 460",acquisto,1,kit,25.0,25.0,stima,,2026-11-30,
+A-14,comune,pouf,"Gommapiuma HR 60 mm, 440 × 440",acquisto,1,pezzo,15.0,15.0,stima,,2026-11-30,
+A-15,comune,rivestimenti,"Feltro di lana 5 mm (poggiatesta, lombare, pouf)",acquisto,0.5,m,30.0,15.0,stima,,2026-11-30,
+A-16,comune,rivestimenti,"Cerniere, cordino elastico, filo per le fodere",acquisto,1,kit,10.0,10.0,stima,,2026-11-30,
+A-17,comune,minuteria,"Dadi a botte M6 × 12, viti M6, dadi a graffe M6 × 4, viti da legno, rondelle",acquisto,1,kit,20.0,20.0,stima,,2026-11-30,
+A-18,comune,regolazioni,"Perno a sfera Ø10, 3 perni a molla con pomello, 3 pomelli M8",acquisto,1,kit,30.0,30.0,stima,,2026-11-30,
+A-19,comune,braccioli,Coppia di braccioli regolabili in altezza (base avvitata),acquisto,1,coppia,46.35,46.35,"verificato: 37,99 € + IVA",https://www.bruneau.it/en/eshop/made_in_italy/accessori-per-sedie/196106506o-jmbpr,2026-11-30,PZ-BRA-01
+A-20,comune,finitura,Olio per legno a bassa emissione di COV,acquisto,1,barattolo,15.0,15.0,stima,,2026-11-30,
+A-30,C,meccanismo,"Meccanismo sincronizzato con ferro dello schienale, interasse 148–150 × 200, ≥ 120 kg",acquisto,1,pezzo,60.0,60.0,stima: nuovo generico o sedia donatrice usata,https://www.bestbuy.ca/en-ca/product/syncro-mechanism-replacement-chair-part-component-for-office-chairs-and-stools/14869680,2026-11-30,PZ-C-01
+A-31,C,base,"Base a 5 razze in metallo, 70 cm, portata 200 kg",acquisto,1,pezzo,42.99,42.99,verificato,https://www.trovaprezzi.it/prezzo_arredamento-ufficio_ricambio_base_sedia_ufficio.aspx,2026-11-30,PZ-BAS-01
+A-32,C,base,"Pistone a gas classe 4, versione corta se disponibile",acquisto,1,pezzo,16.4,16.4,verificato (RES-001),docs/ricerche/RES-001-prezzi-ricambi.md,2026-11-30,PZ-BAS-02
+A-33,C,base,"5 ruote morbide frenate a vuoto EN 12529, perno 11 mm",acquisto,1,set,67.0,67.0,"verificato: 5 × 12,50 CHF",https://www.galaxus.ch/it/s4/product/doerner-helmer-sedia-girevole-parquetdouble-castor-ruote-rotelle-13046309,2026-11-30,PZ-BAS-03
+A-40,B,molle,"Molla a gas bloccabile 705 N, corsa 100, 265 mm (Camloc GS-B3 150–1000 N)",acquisto,1,pezzo,125.0,125.0,verificato (RES-002),docs/ricerche/RES-002-molle.md,2026-11-30,PZ-B-20
+A-41,B,molle,"Molla a gas normale 705 N, stessa lunghezza",acquisto,1,pezzo,60.0,60.0,stima (RES-002),docs/ricerche/RES-002-molle.md,2026-11-30,PZ-B-21
+A-42,B,molle,"Sblocco a cavo Bowden con pulsante, 750–1000 mm",acquisto,1,pezzo,38.0,38.0,verificato (RES-002),docs/ricerche/RES-002-molle.md,2026-11-30,PZ-B-22
+A-43,B,sella,"Taglio laser S235 5 mm, 9 pezzi, 0,15 m² (DXF in cad/dxf)",servizio,1,lavoro,90.0,90.0,"stima, da chiedere",,2026-11-30,PZ-B-03/04/05/06
+A-44,B,sella,"Rulli a perno KR 47 PP (perno M20), C0 ≥ 12 kN",acquisto,4,pezzo,20.0,80.0,stima,,2026-11-30,PZ-B-08
+A-45,B,sella,Cuscinetti 6005-2RS per l'asse A,acquisto,2,pezzo,5.0,10.0,stima,,2026-11-30,PZ-B-05
+A-46,B,sella,"Barre C45 rettificate Ø25 × 450 (asse A), Ø20 × 300 (asse C), Ø20 × 100 × 2 (perni E)",acquisto,1,kit,35.0,35.0,stima,,2026-11-30,PZ-B-04/05/06
+A-47,B,tiranti,Barra filettata M12 8.8 e 4 teste a snodo M12,acquisto,1,kit,30.0,30.0,stima,,2026-11-30,PZ-B-07
+A-48,B,sella,Tubo quadro 40 × 40 × 4 (bracci di P) e angolari 40 × 40 × 4,acquisto,1,kit,20.0,20.0,stima,,2026-11-30,PZ-B-12
+A-49,B,sella,Piastra inclinabile con cono e leva dell'alzata (si usa solo come attacco al pistone),acquisto,1,pezzo,19.9,19.9,verificato,https://www.ebay.de/itm/204634654001,2026-11-30,PZ-B-10
+A-50,B,culla,"Boccole in bronzo 12 × 16 × 4, nastro d'acciaio 25 × 2 × 1 m, bulloneria 8.8",acquisto,1,kit,35.0,35.0,stima,,2026-11-30,PZ-B-01/02
+A-51,B,schienale,Tubo di alluminio 50 × 25 × 3 per la forcella e piastre 6 mm dei bracci,acquisto,1,kit,25.0,25.0,stima,,2026-11-30,PZ-B-09
+A-52,B,base,"Seconda base, pistone corto e ruote, se C resta montata (opzionale)",acquisto,1,set,126.39,126.39,verificato (somma ACQ-31/32/33),https://www.trovaprezzi.it/prezzo_arredamento-ufficio_ricambio_base_sedia_ufficio.aspx,2026-11-30,
+A-53,B,prove,Multistrato di pioppo 18 mm 1220 × 2440 per il modello 1:1,acquisto,1,pannello,88.68,88.68,verificato,https://www.manomano.it/cat/piano+tavolo+legno+rovere,2026-11-30,

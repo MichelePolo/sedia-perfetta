@@ -1,6 +1,6 @@
 # Molle della culla B
 
-Codice di ANL-002. Versione dello script: 1.0.0 (2026-11-30). Usa la geometria e la coppia richiesta di ANL-001 (`../culla_b`).
+Codice di ANL-002. Versione dello script: 1.1.0 (2026-11-30): ingombri reali della seduta e del pattino (DES-002). Usa la geometria e la coppia richiesta di ANL-001 (`../culla_b`).
 
 ## Requisiti
 Python 3.10+, numpy, scipy, matplotlib. Sul computer manca scipy: `pip install --user scipy` oppure eseguire altrove e copiare i risultati.

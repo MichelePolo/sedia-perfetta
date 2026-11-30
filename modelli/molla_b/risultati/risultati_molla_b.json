@@ -1,5 +1,5 @@
 {
-  "versione": "1.0.0",
+  "versione": "1.1.0",
   "lavoro_da_M1_a_M3_J": {
     "70": 87.3,
     "100": 123.7,
@@ -10,156 +10,156 @@
     "corsa_mm": 100,
     "lunghezza_estesa_mm": 265,
     "lunghezza_compressa_mm": 165,
-    "F1_totale_N": 1453,
-    "F1_per_molla_N": 727,
+    "F1_totale_N": 1409,
+    "F1_per_molla_N": 705,
     "progressione": 0.3,
     "bloccabili": 1,
     "precompressione_M1_mm": 3.0,
     "lunghezza_M1_mm": 262.0
   },
   "attacco_C_culla_cm": [
-    -11.0,
-    -16.7
+    -10.8,
+    -17.9
   ],
   "arco_di_regolazione": {
     "centro_cm": [
-      -11.0,
-      -16.7
+      -10.8,
+      -17.9
     ],
     "raggio_cm": 26.2,
-    "lunghezza_70_120kg_cm": 15.9
+    "lunghezza_70_120kg_cm": 10.0
   },
   "scatti": {
     "70": {
-      "theta_deg": -23.2,
+      "theta_deg": -31.9,
       "A_cm": [
-        13.1,
-        -27.0
+        11.4,
+        -31.7
       ],
-      "braccio_M1_cm": 23.8,
-      "braccio_M3_cm": 22.6,
-      "compressione_M3_mm": 64.3,
-      "forza_M3_per_molla_N": 867,
-      "rapporto_min": 0.99,
-      "rapporto_max": 1.536,
+      "braccio_M1_cm": 28.4,
+      "braccio_M3_cm": 28.7,
+      "compressione_M3_mm": 78.1,
+      "forza_M3_per_molla_N": 870,
+      "rapporto_min": 1.257,
+      "rapporto_max": 1.782,
       "rapporto_da_5_gradi": [
-        0.99,
-        1.165
+        1.257,
+        1.386
       ],
       "spinta_per_lasciare_M1_N": [
-        74,
-        83,
-        88
+        108,
+        118,
+        125
       ]
     },
     "80": {
-      "theta_deg": -27.5,
+      "theta_deg": -31.9,
       "A_cm": [
-        12.2,
-        -28.8
+        11.4,
+        -31.7
       ],
-      "braccio_M1_cm": 25.7,
-      "braccio_M3_cm": 25.2,
-      "compressione_M3_mm": 70.1,
-      "forza_M3_per_molla_N": 879,
-      "rapporto_min": 0.979,
-      "rapporto_max": 1.462,
+      "braccio_M1_cm": 28.4,
+      "braccio_M3_cm": 28.7,
+      "compressione_M3_mm": 78.1,
+      "forza_M3_per_molla_N": 870,
+      "rapporto_min": 1.103,
+      "rapporto_max": 1.569,
       "rapporto_da_5_gradi": [
-        0.979,
-        1.12
+        1.103,
+        1.218
       ],
       "spinta_per_lasciare_M1_N": [
-        72,
-        82,
-        88
+        89,
+        99,
+        106
       ]
     },
     "90": {
-      "theta_deg": -32.8,
+      "theta_deg": -32.1,
       "A_cm": [
-        11.0,
-        -30.9
+        11.3,
+        -31.8
       ],
-      "braccio_M1_cm": 27.9,
-      "braccio_M3_cm": 28.0,
-      "compressione_M3_mm": 76.5,
-      "forza_M3_per_molla_N": 893,
-      "rapporto_min": 0.986,
-      "rapporto_max": 1.415,
+      "braccio_M1_cm": 28.5,
+      "braccio_M3_cm": 28.8,
+      "compressione_M3_mm": 78.4,
+      "forza_M3_per_molla_N": 871,
+      "rapporto_min": 0.988,
+      "rapporto_max": 1.406,
       "rapporto_da_5_gradi": [
-        0.986,
-        1.095
+        0.988,
+        1.09
       ],
       "spinta_per_lasciare_M1_N": [
-        73,
-        83,
-        90
+        71,
+        81,
+        88
       ]
     },
     "100": {
-      "theta_deg": -38.7,
+      "theta_deg": -38.3,
       "A_cm": [
-        9.5,
-        -33.1
+        9.7,
+        -34.1
       ],
-      "braccio_M1_cm": 30.0,
-      "braccio_M3_cm": 30.8,
-      "compressione_M3_mm": 82.8,
-      "forza_M3_per_molla_N": 907,
-      "rapporto_min": 0.992,
-      "rapporto_max": 1.375,
+      "braccio_M1_cm": 30.7,
+      "braccio_M3_cm": 31.7,
+      "compressione_M3_mm": 84.9,
+      "forza_M3_per_molla_N": 884,
+      "rapporto_min": 0.993,
+      "rapporto_max": 1.366,
       "rapporto_da_5_gradi": [
-        0.992,
-        1.073
+        0.993,
+        1.069
       ],
       "spinta_per_lasciare_M1_N": [
-        73,
-        84,
-        91
+        71,
+        82,
+        90
       ]
     },
     "110": {
-      "theta_deg": -46.0,
+      "theta_deg": -46.4,
       "A_cm": [
         7.2,
-        -35.5
+        -36.9
       ],
-      "braccio_M1_cm": 32.2,
-      "braccio_M3_cm": 33.5,
-      "compressione_M3_mm": 89.1,
-      "forza_M3_per_molla_N": 921,
-      "rapporto_min": 0.995,
-      "rapporto_max": 1.345,
+      "braccio_M1_cm": 33.0,
+      "braccio_M3_cm": 34.4,
+      "compressione_M3_mm": 91.4,
+      "forza_M3_per_molla_N": 898,
+      "rapporto_min": 0.996,
+      "rapporto_max": 1.338,
       "rapporto_da_5_gradi": [
-        0.995,
-        1.057
+        0.996,
+        1.054
       ],
       "spinta_per_lasciare_M1_N": [
-        73,
-        85,
-        93
+        72,
+        84,
+        92
       ]
     },
     "120": {
-      "theta_deg": -58.0,
+      "theta_deg": -53.8,
       "A_cm": [
-        2.9,
-        -38.9
+        4.6,
+        -39.1
       ],
-      "braccio_M1_cm": 34.6,
-      "braccio_M3_cm": 35.5,
+      "braccio_M1_cm": 34.5,
+      "braccio_M3_cm": 35.7,
       "compressione_M3_mm": 95.0,
-      "forza_M3_per_molla_N": 934,
-      "rapporto_min": 0.982,
-      "rapporto_max": 1.329,
+      "forza_M3_per_molla_N": 906,
+      "rapporto_min": 0.956,
+      "rapporto_max": 1.286,
       "rapporto_da_5_gradi": [
-        0.982,
-        1.046
+        0.956,
+        1.014
       ],
       "spinta_per_lasciare_M1_N": [
-        76,
-        89,
-        97
+        66,
+        79,
+        87
       ]
     }
   },
@@ -168,52 +168,52 @@
     "M3": 1.11
   },
   "banda_attrito_Nm": [
-    18.3,
-    30.5
+    18.8,
+    31.3
   ],
-  "blocco_forza_molla_bloccabile_N": 1912,
-  "coppia_su_fine_corsa_M1_a_vuoto_Nm": 507,
+  "blocco_forza_molla_bloccabile_N": 1928,
+  "coppia_su_fine_corsa_M1_a_vuoto_Nm": 491,
   "sensibilita_progressione": {
     "0.15": {
       "70": [
-        0.91,
-        1.53
+        1.138,
+        1.774
       ],
       "100": [
-        0.895,
-        1.369
+        0.894,
+        1.36
       ],
       "120": [
-        0.875,
-        1.323
+        0.852,
+        1.28
       ]
     },
     "0.3": {
       "70": [
-        0.99,
-        1.536
+        1.257,
+        1.782
       ],
       "100": [
-        0.992,
-        1.375
+        0.993,
+        1.366
       ],
       "120": [
-        0.982,
-        1.329
+        0.956,
+        1.286
       ]
     },
     "0.5": {
       "70": [
-        1.096,
-        1.546
+        1.408,
+        1.793
       ],
       "100": [
-        1.104,
-        1.383
+        1.103,
+        1.374
       ],
       "120": [
-        1.093,
-        1.337
+        1.061,
+        1.294
       ]
     }
   },
