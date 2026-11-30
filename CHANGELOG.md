@@ -2,6 +2,19 @@
 
 Formato [Keep a Changelog](https://keepachangelog.com/it/1.1.0/), versioni semantiche.
 
+## [0.4.0] — 2026-11-30
+
+### Aggiunto
+- ANL-002: dimensionamento delle molle di B (`modelli/molla_b/molla_b.py` 1.0.0), con risultati JSON e due figure.
+- ADR-0008: due molle a gas da 730 N, una bloccabile, attacco sulla sella su un arco a scatti per 70–120 kg (proposta).
+- DES-001 v0.3: istantanea `docs/design/DES-001-v0.3.md`.
+
+### Modificato
+- RES-002 v0.2.0: molle bloccabili, attrito, sblocco a cavo, distinta con prezzi; restano due preventivi.
+- DES-001 v0.3 (documento vivo, revisione 20): sezione B con le molle, blocco nella molla invece del freno sui rulli, confronto e piano aggiornati.
+- ADR-0007: nota di rimando ad ADR-0008.
+- README, registro ADR, registro artefatti, sessione S02.
+
 ## [0.3.1] — 2026-11-30
 
 ### Modificato
